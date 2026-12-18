@@ -1,0 +1,32 @@
+
+import json
+from pathlib import Path
+
+# Lokasi folder data
+DATA_DIR = Path("Data/boundaries")
+
+files = {
+    "ADM1": DATA_DIR / "geoBoundaries-TLS-ADM1.geojson",
+    "ADM2": DATA_DIR / "geoBoundaries-TLS-ADM2.geojson",
+    "SUCO": DATA_DIR / "all-suco.json",
+}
+
+print("=== DNMG BOUNDARIES CHECK ===")
+
+for name, path in files.items():
+    print(f"\nChecking {name}: {path}")
+
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+
+    if name in ["ADM1", "ADM2"]:
+        print("Type:", data.get("type"))
+        print("Number of features:", len(data.get("features", [])))
+    else:
+        print("Type:", type(data).__name__)
+        if isinstance(data, list):
+            print("Number of records:", len(data))
+        elif isinstance(data, dict):
+            print("Main keys:", list(data.keys()))
+
+print("\nBoundary check completed!")

@@ -1,0 +1,443 @@
+﻿id,name_en,name_local,slug,lat,lon,parent_id,parent_name_en,parent_name_local
+TL030315,Abafala,Abafala,abafala-tl030315,-8.565,126.57,TL0303,Quelicai,Quelicai
+TL120401,Abani,Abani,abani-tl120401,-9.462,124.333,TL1204,Passabe,Passabe
+TL110503,Abat Oan,Abat Oan,abat-oan-tl110503,-8.914,126.047,TL1105,Barique/Natarbora,Barique/Natarbora
+TL030308,Abo,Abo,abo-tl030308,-8.634,126.56,TL0303,Quelicai,Quelicai
+TL060202,Acadiru Hun,Acadiru Hun,acadiru-hun-tl060202,-8.553,125.588,TL0602,Nain Feto,Nain Feto
+TL020202,Acubilitoho,Acubilitoho,acubilitoho-tl020202,-8.721,125.673,TL0202,Liquidoe,Liquidoe
+TL080206,Açumano,Açumano,aumano-tl080206,-8.686,125.344,TL0802,Liquiçá,Liquiçá
+TL020301,Acumau,Acumau,acumau-tl020301,-8.608,125.672,TL0203,Remexio,Remexio
+TL090401,Afabubu,Afabubu,afabubu-tl090401,-8.541,126.764,TL0904,Luro,Luro
+TL030310,Afaca,Afaca,afaca-tl030310,-8.54,126.602,TL0303,Quelicai,Quelicai
+TL030401,Afaloicai,Afaloicai,afaloicai-tl030401,-8.667,126.607,TL0304,Baguia,Baguia
+TL130104,Afaloicai,Afaloicai,afaloicai-tl130104,-8.671,126.651,TL1301,Uatucarbau,Uatucarbau
+TL130306,Afaloicai,Afaloicai,afaloicai-tl130306,-8.721,126.54,TL1303,Uato-Lari,Uato-Lari
+TL130503,Ahic,Ahic,ahic-tl130503,-8.866,126.149,TL1305,Lacluta,Lacluta
+TL040601,Ai-Assa,Ai-Assa,ai-assa-tl040601,-9.052,125.316,TL0406,Bobonaro,Bobonaro
+TL040401,Aidabaleten,Aidabaleten,aidabaleten-tl040401,-8.818,125.111,TL0404,Atabae,Atabae
+TL090301,Ailebere,Ailebere,ailebere-tl090301,-8.717,126.814,TL0903,Iliomar,Iliomar
+TL070504,Ailelo,Ailelo,ailelo-tl070504,-8.801,125.29,TL0705,Hatolia,Hatolia
+TL110106,Ailili,Ailili,ailili-tl110106,-8.576,125.983,TL1101,Manatuto,Manatuto
+TL010101,Ainaro,Ainaro,ainaro-tl010101,-8.998,125.504,TL0101,Ainaro,Ainaro
+TL020101,Aisirimou,Aisirimou,aisirimou-tl020101,-8.685,125.575,TL0201,Aileu Vila,Aileu Vila
+TL110102,Aiteas,Aiteas,aiteas-tl110102,-8.582,126.029,TL1101,Manatuto,Manatuto
+TL100401,Aitemua,Aitemua,aitemua-tl100401,-8.853,125.7,TL1004,Turiscai,Turiscai
+TL100201,Aituha,Aituha,aituha-tl100201,-8.967,125.788,TL1002,Alas,Alas
+TL010304,Aitutu,Aitutu,aitutu-tl010304,-8.893,125.62,TL0103,Maubisse,Maubisse
+TL030402,Alaua Craic,Alaua Craic,alaua-craic-tl030402,-8.626,126.645,TL0304,Baguia,Baguia
+TL030403,Alaua Leten,Alaua Leten,alaua-leten-tl030403,-8.62,126.671,TL0304,Baguia,Baguia
+TL070503,Asulau,Asulau,asulau-tl070503,-8.755,125.242,TL0705,Hatolia,Hatolia
+TL040402,Atabae,Atabae,atabae-tl040402,-8.797,125.197,TL0404,Atabae,Atabae
+TL070409,Atadame/Malabe,Atadame/Malabe,atadamemalabe-tl070409,-8.939,125.393,TL0704,Atsabe,Atsabe
+TL070402,Atara,Atara,atara-tl070402,-8.96,125.409,TL0704,Atsabe,Atsabe
+TL060401,Atauro Vila/Maumeta,Atauro Vila/Maumeta,atauro-vilamaumeta-tl060401,-8.267,125.596,TL0604,Atauro,Atauro
+TL030201,Atelari,Atelari,atelari-tl030201,-8.556,126.716,TL0302,Laga,Laga
+TL040602,Atu-Aben,Atu-Aben,atu-aben-tl040602,-8.998,125.329,TL0406,Bobonaro,Bobonaro
+TL040204,Atudara,Atudara,atudara-tl040204,-8.94,125.3,TL0402,Cailaco,Cailaco
+TL110501,Aubeon,Aubeon,aubeon-tl110501,-8.989,126.102,TL1105,Barique/Natarbora,Barique/Natarbora
+TL070403,Baboi Craic,Baboi Craic,baboi-craic-tl070403,-8.928,125.428,TL0704,Atsabe,Atsabe
+TL130305,Babulo,Babulo,babulo-tl130305,-8.742,126.573,TL1303,Uato-Lari,Uato-Lari
+TL100103,Babulu,Babulu,babulu-tl100103,-9.045,125.677,TL1001,Same,Same
+TL030601,Bado Ho'o,Bado Ho'o,bado-hoo-tl030601,-8.65,126.438,TL0306,Venilale,Venilale
+TL090201,Baduro,Baduro,baduro-tl090201,-8.425,126.885,TL0902,Lautém,Lautém
+TL030301,Baguia,Baguia,baguia-tl030301,-8.587,126.557,TL0303,Quelicai,Quelicai
+TL030602,Baha Mori,Baha Mori,baha-mori-tl030602,-8.612,126.435,TL0306,Venilale,Venilale
+TL130402,Bahalarauain,Bahalarauain,bahalarauain-tl130402,-8.849,126.261,TL1304,Viqueque,Viqueque
+TL130105,Bahatata,Bahatata,bahatata-tl130105,-8.677,126.717,TL1301,Uatucarbau,Uatucarbau
+TL030101,Bahu,Bahu,bahu-tl030101,-8.465,126.431,TL0301,Baucau,Baucau
+TL060504,Bairro Pite,Bairro Pite,bairro-pite-tl060504,-8.569,125.556,TL0605,Dom Aleixo,Dom Aleixo
+TL060605,Balibar,Balibar,balibar-tl060605,-8.594,125.594,TL0606,Cristo Rei,Cristo Rei
+TL040301,Balibo Vila,Balibo Vila,balibo-vila-tl040301,-8.961,125.044,TL0403,Balibo,Balibo
+TL120205,Banafi,Banafi,banafi-tl120205,-9.403,124.308,TL1202,Nitibe,Nitibe
+TL020102,Bandudato,Bandudato,bandudato-tl020102,-8.766,125.591,TL0201,Aileu Vila,Aileu Vila
+TL090402,Baricafa,Baricafa,baricafa-tl090402,-8.588,126.818,TL0904,Luro,Luro
+TL110504,Barique,Barique,barique-tl110504,-8.808,126.046,TL1105,Barique/Natarbora,Barique/Natarbora
+TL110604,Batara,Batara,batara-tl110604,-8.692,125.925,TL1106,Laclubar,Laclubar
+TL040306,Batugade,Batugade,batugade-tl040306,-8.962,124.981,TL0403,Balibo,Balibo
+TL070406,Batumanu,Batumanu,batumanu-tl070406,-8.945,125.365,TL0704,Atsabe,Atsabe
+TL090101,Bauro,Bauro,bauro-tl090101,-8.451,127.061,TL0901,Lospalos,Lospalos
+TL070412,Beboi Leten,Beboi Leten,beboi-leten-tl070412,-8.908,125.448,TL0704,Atsabe,Atsabe
+TL050501,Beco,Beco,beco-tl050501,-9.2,125.363,TL0505,Suai,Suai
+TL060602,Becora,Becora,becora-tl060602,-8.572,125.612,TL0606,Cristo Rei,Cristo Rei
+TL050404,Belecasac,Belecasac,belecasac-tl050404,-9.242,125.267,TL0504,Maukatar,Maukatar
+TL060403,Beloi,Beloi,beloi-tl060403,-8.212,125.585,TL0604,Atauro,Atauro
+TL050202,Belulik Leten,Belulik Leten,belulik-leten-tl050202,-9.25,125.012,TL0502,Fatumean,Fatumean
+TL060203,Bemori,Bemori,bemori-tl060203,-8.562,125.588,TL0602,Nain Feto,Nain Feto
+TL120202,Bene-Ufe,Bene-Ufe,bene-ufe-tl120202,-9.362,124.116,TL1202,Nitibe,Nitibe
+TL020205,Bereleu,Bereleu,bereleu-tl020205,-8.735,125.702,TL0202,Liquidoe,Liquidoe
+TL100402,Beremana,Beremana,beremana-tl100402,-8.852,125.729,TL1004,Turiscai,Turiscai
+TL100104,Betano,Betano,betano-tl100104,-9.135,125.738,TL1001,Same,Same
+TL020203,Betulau,Betulau,betulau-tl020203,-8.753,125.669,TL0202,Liquidoe,Liquidoe
+TL130404,Bibileo,Bibileo,bibileo-tl130404,-8.949,126.302,TL1304,Viqueque,Viqueque
+TL060405,Biceli,Biceli,biceli-tl060405,-8.163,125.619,TL0604,Atauro,Atauro
+TL060205,Bidau Lecidere,Bidau Lecidere,bidau-lecidere-tl060205,-8.551,125.586,TL0602,Nain Feto,Nain Feto
+TL060607,Bidau Santana,Bidau Santana,bidau-santana-tl060607,-8.555,125.606,TL0606,Cristo Rei,Cristo Rei
+TL120107,Bobocase,Bobocase,bobocase-tl120107,-9.263,124.381,TL1201,Pante Macassar,Pante Macassar
+TL120301,Bobometo,Bobometo,bobometo-tl120301,-9.353,124.375,TL1203,Oesilo,Oesilo
+TL040603,Bobonaro,Bobonaro,bobonaro-tl040603,-9.039,125.338,TL0406,Bobonaro,Bobonaro
+TL030306,Bualale,Bualale,bualale-tl030306,-8.618,126.523,TL0303,Quelicai,Quelicai
+TL100301,Bubususo,Bubususo,bubususo-tl100301,-8.922,125.784,TL1003,Fatuberliu,Fatuberliu
+TL030102,Bucoli,Bucoli,bucoli-tl030102,-8.484,126.333,TL0301,Baucau,Baucau
+TL030104,Buibau,Buibau,buibau-tl030104,-8.505,126.458,TL0301,Baucau,Baucau
+TL130202,Builale,Builale,builale-tl130202,-8.686,126.352,TL1302,Ossu,Ossu
+TL030103,Buruma,Buruma,buruma-tl030103,-8.465,126.479,TL0301,Baucau,Baucau
+TL090104,Cacavem,Cacavem,cacavem-tl090104,-8.587,126.915,TL0901,Lospalos,Lospalos
+TL030111,Caibada,Caibada,caibada-tl030111,-8.436,126.431,TL0301,Baucau,Baucau
+TL100305,Caicasa,Caicasa,caicasa-tl100305,-8.925,125.825,TL1003,Fatuberliu,Fatuberliu
+TL060104,Caicoli,Caicoli,caicoli-tl060104,-8.56,125.576,TL0601,Vera Cruz,Vera Cruz
+TL030507,Caicua,Caicua,caicua-tl030507,-8.571,126.281,TL0305,Vemasse,Vemasse
+TL100403,Caimauc,Caimauc,caimauc-tl100403,-8.803,125.702,TL1004,Turiscai,Turiscai
+TL090302,Cainliu,Cainliu,cainliu-tl090302,-8.655,126.797,TL0903,Iliomar,Iliomar
+TL110203,Cairui,Cairui,cairui-tl110203,-8.635,126.131,TL1102,Laleia,Laleia
+TL060603,Camea,Camea,camea-tl060603,-8.562,125.623,TL0606,Cristo Rei,Cristo Rei
+TL050504,Camenaça,Camenaça,camenaa-tl050504,-9.305,125.311,TL0505,Suai,Suai
+TL040604,Carabau,Carabau,carabau-tl040604,-9.041,125.378,TL0406,Bobonaro,Bobonaro
+TL130407,Caraubalo,Caraubalo,caraubalo-tl130407,-8.859,126.422,TL1304,Viqueque,Viqueque
+TL050604,Casabauc,Casabauc,casabauc-tl050604,-9.382,125.215,TL0506,Tilomar,Tilomar
+TL010105,Cassa,Cassa,cassa-tl010105,-9.105,125.507,TL0101,Ainaro,Ainaro
+TL070304,Catrai-Craic,Catrai-Craic,catrai-craic-tl070304,-8.88,125.471,TL0703,Letefoho,Letefoho
+TL070305,Catrai Leten,Catrai Leten,catrai-leten-tl070305,-8.872,125.411,TL0703,Letefoho,Letefoho
+TL100302,Clacuc,Clacuc,clacuc-tl100302,-8.985,125.98,TL1003,Fatuberliu,Fatuberliu
+TL070502,Coliate-Leotelo,Coliate-Leotelo,coliate-leotelo-tl070502,-8.823,125.37,TL0705,Hatolia,Hatolia
+TL040605,Colimau,Colimau,colimau-tl040605,-8.994,125.405,TL0406,Bobonaro,Bobonaro
+TL060105,Colmera,Colmera,colmera-tl060105,-8.556,125.572,TL0601,Vera Cruz,Vera Cruz
+TL090202,Com,Com,com-tl090202,-8.374,127.064,TL0902,Lautém,Lautém
+TL060503,Comoro,Comoro,comoro-tl060503,-8.576,125.524,TL0605,Dom Aleixo,Dom Aleixo
+TL120104,Costa,Costa,costa-tl120104,-9.247,124.419,TL1201,Pante Macassar,Pante Macassar
+TL040606,Cotabot,Cotabot,cotabot-tl040606,-9.021,125.422,TL0406,Bobonaro,Bobonaro
+TL090403,Cotamutu,Cotamutu,cotamutu-tl090403,-8.537,126.816,TL0904,Luro,Luro
+TL020401,Cotolau,Cotolau,cotolau-tl020401,-8.62,125.586,TL0204,Laulara,Laulara
+TL040303,Cowa,Cowa,cowa-tl040303,-9.022,124.983,TL0403,Balibo,Balibo
+TL110101,Cribas,Cribas,cribas-tl110101,-8.677,126.031,TL1101,Manatuto,Manatuto
+TL060601,Culu Hun,Culu Hun,culu-hun-tl060601,-8.56,125.594,TL0606,Cristo Rei,Cristo Rei
+TL120103,Cunha,Cunha,cunha-tl120103,-9.311,124.308,TL1201,Pante Macassar,Pante Macassar
+TL100105,Daisua,Daisua,daisua-tl100105,-9.05,125.638,TL1001,Same,Same
+TL060107,Dare,Dare,dare-tl060107,-8.602,125.561,TL0601,Vera Cruz,Vera Cruz
+TL080203,Darulete,Darulete,darulete-tl080203,-8.656,125.352,TL0802,Liquiçá,Liquiçá
+TL080201,Dato,Dato,dato-tl080201,-8.623,125.308,TL0802,Liquiçá,Liquiçá
+TL050303,Dato Rua,Dato Rua,dato-rua-tl050303,-9.247,125.071,TL0503,Forohem,Forohem
+TL050304,Dato Tolu,Dato Tolu,dato-tolu-tl050304,-9.249,125.147,TL0503,Forohem,Forohem
+TL040206,Dau Udo,Dau Udo,dau-udo-tl040206,-8.886,125.273,TL0402,Cailaco,Cailaco
+TL090203,Daudare,Daudare,daudare-tl090203,-8.447,126.809,TL0902,Lautém,Lautém
+TL050502,Debos,Debos,debos-tl050502,-9.319,125.209,TL0505,Suai,Suai
+TL030408,Defa Uassi,Defa Uassi,defa-uassi-tl030408,-8.6,126.692,TL0304,Baguia,Baguia
+TL070108,Deleco,Deleco,deleco-tl070108,-8.669,125.501,TL0701,Railaco,Railaco
+TL040504,Deudet,Deudet,deudet-tl040504,-9.165,125.251,TL0405,Lolotoe,Lolotoe
+TL130504,Dilor,Dilor,dilor-tl130504,-8.812,126.201,TL1305,Lacluta,Lacluta
+TL100202,Dotic,Dotic,dotic-tl100202,-9.034,125.877,TL1002,Alas,Alas
+TL070301,Ducurai,Ducurai,ducurai-tl070301,-8.846,125.47,TL0703,Letefoho,Letefoho
+TL060302,Duyung (Sereia),Duyung (Sereia),duyung-sereia-tl060302,-8.528,125.8,TL0603,Metinaro,Metinaro
+TL010305,Edi,Edi,edi-tl010305,-8.855,125.637,TL0103,Maubisse,Maubisse
+TL070307,Eraulo,Eraulo,eraulo-tl070307,-8.802,125.472,TL0703,Letefoho,Letefoho
+TL070210,Estado,Estado,estado-tl070210,-8.787,125.427,TL0702,Ermera,Ermera
+TL090204,Euquisi,Euquisi,euquisi-tl090204,-8.456,126.773,TL0902,Lautém,Lautém
+TL020305,Fadabloco,Fadabloco,fadabloco-tl020305,-8.663,125.695,TL0203,Remexio,Remexio
+TL080102,Fahilebo,Fahilebo,fahilebo-tl080102,-8.64,125.412,TL0801,Bazartete,Bazartete
+TL100303,Fahinehan,Fahinehan,fahinehan-tl100303,-8.945,125.747,TL1003,Fatuberliu,Fatuberliu
+TL020103,Fahiria,Fahiria,fahiria-tl020103,-8.725,125.604,TL0201,Aileu Vila,Aileu Vila
+TL020206,Fahisoi,Fahisoi,fahisoi-tl020206,-8.69,125.644,TL0202,Liquidoe,Liquidoe
+TL020308,Fahisoi,Fahisoi,fahisoi-tl020308,-8.66,125.648,TL0203,Remexio,Remexio
+TL030107,Fariuai,Fariuai,fariuai-tl030107,-8.552,126.383,TL0301,Baucau,Baucau
+TL020405,Fatisi,Fatisi,fatisi-tl020405,-8.642,125.522,TL0204,Laulara,Laulara
+TL010309,Fatu-Besi,Fatu-Besi,fatu-besi-tl010309,-8.805,125.626,TL0103,Maubisse,Maubisse
+TL070512,Fatubolu,Fatubolu,fatubolu-tl070512,-8.757,125.364,TL0705,Hatolia,Hatolia
+TL020104,Fatubosa,Fatubosa,fatubosa-tl020104,-8.822,125.549,TL0201,Aileu Vila,Aileu Vila
+TL100304,Fatucahi,Fatucahi,fatucahi-tl100304,-8.948,125.884,TL1003,Fatuberliu,Fatuberliu
+TL100411,Fatucalo,Fatucalo,fatucalo-tl100411,-8.776,125.795,TL1004,Turiscai,Turiscai
+TL070513,Fatuessi,Fatuessi,fatuessi-tl070513,-8.757,125.32,TL0705,Hatolia,Hatolia
+TL060501,Fatuhada,Fatuhada,fatuhada-tl060501,-8.55,125.554,TL0605,Dom Aleixo,Dom Aleixo
+TL050704,Fatuleto,Fatuleto,fatuleto-tl050704,-9.12,125.418,TL0507,Zumalai,Zumalai
+TL030607,Fatulia,Fatulia,fatulia-tl030607,-8.656,126.343,TL0306,Venilale,Venilale
+TL050101,Fatululic,Fatululic,fatululic-tl050101,-9.197,125.129,TL0501,Fatululic,Fatululic
+TL110403,Fatumacerec,Fatumacerec,fatumacerec-tl110403,-8.862,125.894,TL1104,Soibada,Soibada
+TL110605,Fatumaquerec,Fatumaquerec,fatumaquerec-tl110605,-8.806,125.836,TL1106,Laclubar,Laclubar
+TL080101,Fatumasi,Fatumasi,fatumasi-tl080101,-8.622,125.383,TL0801,Bazartete,Bazartete
+TL050201,Fatumea,Fatumea,fatumea-tl050201,-9.213,125.056,TL0502,Fatumean,Fatumean
+TL070104,Fatuquero,Fatuquero,fatuquero-tl070104,-8.7,125.449,TL0701,Railaco,Railaco
+TL020304,Faturasa,Faturasa,faturasa-tl020304,-8.667,125.752,TL0203,Remexio,Remexio
+TL020204,Faturilau,Faturilau,faturilau-tl020204,-8.735,125.764,TL0202,Liquidoe,Liquidoe
+TL010402,Foho-ai-Lico,Foho-ai-Lico,foho-ai-lico-tl010402,-9.122,125.643,TL0104,Hatu-Udo,Hatu-Udo
+TL100410,Foholau,Foholau,foholau-tl100410,-8.864,125.777,TL1004,Turiscai,Turiscai
+TL050601,Foholulic,Foholulic,foholulic-tl050601,-9.343,125.076,TL0506,Tilomar,Tilomar
+TL050301,Fohoren,Fohoren,fohoren-tl050301,-9.286,125.126,TL0503,Forohem,Forohem
+TL090303,Fuat,Fuat,fuat-tl090303,-8.641,126.882,TL0903,Iliomar,Iliomar
+TL090102,Fuiloro,Fuiloro,fuiloro-tl090102,-8.503,127.013,TL0901,Lospalos,Lospalos
+TL110602,Funar,Funar,funar-tl110602,-8.726,125.862,TL1106,Laclubar,Laclubar
+TL040507,Gildapil,Gildapil,gildapil-tl040507,-9.102,125.201,TL0405,Lolotoe,Lolotoe
+TL040202,Goulolo,Goulolo,goulolo-tl040202,-8.925,125.298,TL0402,Cailaco,Cailaco
+TL070306,Goulolo,Goulolo,goulolo-tl070306,-8.809,125.438,TL0703,Letefoho,Letefoho
+TL060206,Gricenfor,Gricenfor,gricenfor-tl060206,-8.554,125.583,TL0602,Nain Feto,Nain Feto
+TL100106,Grotu,Grotu,grotu-tl100106,-9.033,125.601,TL1001,Same,Same
+TL040503,Guda,Guda,guda-tl040503,-9.13,125.304,TL0405,Lolotoe,Lolotoe
+TL040207,Guenu Lai,Guenu Lai,guenu-lai-tl040207,-8.902,125.293,TL0402,Cailaco,Cailaco
+TL080307,Gugleur,Gugleur,gugleur-tl080307,-8.687,125.159,TL0803,Maubara,Maubara
+TL080302,Guiço,Guiço,guio-tl080302,-8.711,125.182,TL0803,Maubara,Maubara
+TL030309,Guruca,Guruca,guruca-tl030309,-8.567,126.606,TL0303,Quelicai,Quelicai
+TL030404,Haeconi,Haeconi,haeconi-tl030404,-8.623,126.624,TL0304,Baguia,Baguia
+TL040404,Hataz,Hataz,hataz-tl040404,-8.877,125.158,TL0404,Atabae,Atabae
+TL070508,Hatolia,Hatolia,hatolia-tl070508,-8.83,125.329,TL0705,Hatolia,Hatolia
+TL070308,Hatugau,Hatugau,hatugau-tl070308,-8.844,125.395,TL0703,Letefoho,Letefoho
+TL080205,Hatuquessi,Hatuquessi,hatuquessi-tl080205,-8.643,125.314,TL0802,Liquiçá,Liquiçá
+TL110202,Haturalan,Haturalan,haturalan-tl110202,-8.578,126.123,TL1102,Laleia,Laleia
+TL070302,Haupu,Haupu,haupu-tl070302,-8.84,125.423,TL0703,Letefoho,Letefoho
+TL020307,Hautoho,Hautoho,hautoho-tl020307,-8.678,125.676,TL0203,Remexio,Remexio
+TL060604,Hera,Hera,hera-tl060604,-8.556,125.66,TL0606,Cristo Rei,Cristo Rei
+TL020107,Hoholau,Hoholau,hoholau-tl020107,-8.767,125.481,TL0201,Aileu Vila,Aileu Vila
+TL110304,Hohorai,Hohorai,hohorai-tl110304,-8.608,125.79,TL1103,Laclo,Laclo
+TL100102,Holarua,Holarua,holarua-tl100102,-8.945,125.647,TL1001,Same,Same
+TL050401,Holpilat,Holpilat,holpilat-tl050401,-9.203,125.212,TL0504,Maukatar,Maukatar
+TL040105,Holsa,Holsa,holsa-tl040105,-9.003,125.217,TL0401,Maliana,Maliana
+TL090103,Home,Home,home-tl090103,-8.488,126.942,TL0901,Lospalos,Lospalos
+TL010307,Horai-Quic,Horai-Quic,horai-quic-tl010307,-8.869,125.568,TL0103,Maubisse,Maubisse
+TL070206,Humboe,Humboe,humboe-tl070206,-8.761,125.436,TL0702,Ermera,Ermera
+TL040618,Ilat-Laun,Ilat-Laun,ilat-laun-tl040618,-8.98,125.323,TL0406,Bobonaro,Bobonaro
+TL110105,Iliheu,Iliheu,iliheu-tl110105,-8.546,125.953,TL1101,Manatuto,Manatuto
+TL090205,Ililai,Ililai,ililai-tl090205,-8.448,126.731,TL0902,Lautém,Lautém
+TL090304,Iliomar I,Iliomar I,iliomar-i-tl090304,-8.699,126.899,TL0903,Iliomar,Iliomar
+TL090305,Iliomar II,Iliomar II,iliomar-ii-tl090305,-8.736,126.831,TL0903,Iliomar,Iliomar
+TL130101,Irabin de Baixo,Irabin de Baixo,irabin-de-baixo-tl130101,-8.73,126.699,TL1301,Uatucarbau,Uatucarbau
+TL130102,Irabin de Cima,Irabin de Cima,irabin-de-cima-tl130102,-8.716,126.715,TL1301,Uatucarbau,Uatucarbau
+TL060502,Kampung Alor,Kampung Alor,kampung-alor-tl060502,-8.551,125.561,TL0605,Dom Aleixo,Dom Aleixo
+TL050505,Labarai,Labarai,labarai-tl050505,-9.255,125.319,TL0505,Suai,Suai
+TL090404,Lacawa,Lacawa,lacawa-tl090404,-8.536,126.789,TL0904,Luro,Luro
+TL070411,Laclo,Laclo,laclo-tl070411,-8.927,125.398,TL0704,Atsabe,Atsabe
+TL050302,Lactos,Lactos,lactos-tl050302,-9.249,125.099,TL0503,Forohem,Forohem
+TL110301,Lacumesac,Lacumesac,lacumesac-tl110301,-8.582,125.937,TL1103,Laclo,Laclo
+TL020105,Lahae,Lahae,lahae-tl020105,-8.803,125.583,TL0201,Aileu Vila,Aileu Vila
+TL060101,Lahane Ocidental,Lahane Ocidental,lahane-ocidental-tl060101,-8.582,125.578,TL0601,Vera Cruz,Vera Cruz
+TL060204,Lahane Oriental,Lahane Oriental,lahane-oriental-tl060204,-8.577,125.589,TL0602,Nain Feto,Nain Feto
+TL040101,Lahomea,Lahomea,lahomea-tl040101,-9.009,125.243,TL0401,Maliana,Maliana
+TL030312,Laisorolai de Baixo,Laisorolai de Baixo,laisorolai-de-baixo-tl030312,-8.633,126.525,TL0303,Quelicai,Quelicai
+TL030311,Laisorolai de Cima,Laisorolai de Cima,laisorolai-de-cima-tl030311,-8.652,126.556,TL0303,Quelicai,Quelicai
+TL050602,Lalawa,Lalawa,lalawa-tl050602,-9.382,125.118,TL0506,Tilomar,Tilomar
+TL130501,Laline,Laline,laline-tl130501,-8.759,126.142,TL1305,Lacluta,Lacluta
+TL120106,Lalisuc,Lalisuc,lalisuc-tl120106,-9.24,124.339,TL1201,Pante Macassar,Pante Macassar
+TL030406,Lari Sula,Lari Sula,lari-sula-tl030406,-8.647,126.722,TL0304,Baguia,Baguia
+TL070405,Lasaun,Lasaun,lasaun-tl070405,-8.963,125.358,TL0704,Atsabe,Atsabe
+TL070208,Lauala,Lauala,lauala-tl070208,-8.742,125.461,TL0702,Ermera,Ermera
+TL070303,Lauana,Lauana,lauana-tl070303,-8.895,125.417,TL0703,Letefoho,Letefoho
+TL070408,Laubono,Laubono,laubono-tl070408,-8.937,125.338,TL0704,Atsabe,Atsabe
+TL080106,Lauhata,Lauhata,lauhata-tl080106,-8.591,125.373,TL0801,Bazartete,Bazartete
+TL020106,Lausi,Lausi,lausi-tl020106,-8.806,125.602,TL0201,Aileu Vila,Aileu Vila
+TL030409,Lavateri,Lavateri,lavateri-tl030409,-8.552,126.647,TL0304,Baguia,Baguia
+TL040609,Leber,Leber,leber-tl040609,-9.093,125.26,TL0406,Bobonaro,Bobonaro
+TL040505,Lebos,Lebos,lebos-tl040505,-9.146,125.203,TL0405,Lolotoe,Lolotoe
+TL070205,Leguimea,Leguimea,leguimea-tl070205,-8.776,125.408,TL0702,Ermera,Ermera
+TL070410,Leimea Leten,Leimea Leten,leimea-leten-tl070410,-8.89,125.379,TL0704,Atsabe,Atsabe
+TL070505,Leimeacraic,Leimeacraic,leimeacraic-tl070505,-8.881,125.326,TL0705,Hatolia,Hatolia
+TL120204,Lela-Ufe,Lela-Ufe,lela-ufe-tl120204,-9.363,124.268,TL1202,Nitibe,Nitibe
+TL030307,Lelalai,Lelalai,lelalai-tl030307,-8.649,126.505,TL0303,Quelicai,Quelicai
+TL070501,Lemia Sorimbalu,Lemia Sorimbalu,lemia-sorimbalu-tl070501,-8.857,125.371,TL0705,Hatolia,Hatolia
+TL110402,Leo Hat,Leo Hat,leo-hat-tl110402,-8.847,125.984,TL1104,Soibada,Soibada
+TL040302,Leohito,Leohito,leohito-tl040302,-8.994,125.069,TL0403,Balibo,Balibo
+TL040304,Leolima,Leolima,leolima-tl040304,-8.91,125.075,TL0403,Balibo,Balibo
+TL080107,Leorema,Leorema,leorema-tl080107,-8.67,125.383,TL0801,Bazartete,Bazartete
+TL080207,Leoteala,Leoteala,leoteala-tl080207,-8.696,125.288,TL0802,Liquiçá,Liquiçá
+TL050706,Lepo,Lepo,lepo-tl050706,-9.112,125.404,TL0507,Zumalai,Zumalai
+TL100404,Lesuata,Lesuata,lesuata-tl100404,-8.79,125.756,TL1004,Turiscai,Turiscai
+TL100101,Letefoho,Letefoho,letefoho-tl100101,-8.991,125.635,TL1001,Same,Same
+TL030303,Letemuno,Letemuno,letemuno-tl030303,-8.606,126.546,TL0303,Quelicai,Quelicai
+TL090105,Leuro,Leuro,leuro-tl090105,-8.533,126.908,TL0901,Lospalos,Lospalos
+TL130209,Liaruca,Liaruca,liaruca-tl130209,-8.723,126.287,TL1302,Ossu,Ossu
+TL030207,Libagua,Libagua,libagua-tl030207,-8.507,126.662,TL0302,Laga,Laga
+TL110201,Lifau,Lifau,lifau-tl110201,-8.544,126.123,TL1102,Laleia,Laleia
+TL120102,Lifau,Lifau,lifau-tl120102,-9.223,124.3,TL1201,Pante Macassar,Pante Macassar
+TL070101,Lihu,Lihu,lihu-tl070101,-8.671,125.439,TL0701,Railaco,Railaco
+TL080301,Lissadila,Lissadila,lissadila-tl080301,-8.696,125.234,TL0803,Maubara,Maubara
+TL070511,Lissapat,Lissapat,lissapat-tl070511,-8.726,125.363,TL0705,Hatolia,Hatolia
+TL100405,Liurai,Liurai,liurai-tl100405,-8.816,125.741,TL1004,Turiscai,Turiscai
+TL010401,Lleolima,Lleolima,lleolima-tl010401,-9.116,125.583,TL0104,Hatu-Udo,Hatu-Udo
+TL030302,Locoliu,Locoliu,locoliu-tl030302,-8.613,126.565,TL0303,Quelicai,Quelicai
+TL130207,Loi-Huno,Loi-Huno,loi-huno-tl130207,-8.799,126.421,TL1302,Ossu,Ossu
+TL130106,Loi Ulu,Loi Ulu,loi-ulu-tl130106,-8.675,126.692,TL1301,Uatucarbau,Uatucarbau
+TL080202,Loidahar,Loidahar,loidahar-tl080202,-8.622,125.326,TL0802,Liquiçá,Liquiçá
+TL030504,Loilubo,Loilubo,loilubo-tl030504,-8.602,126.35,TL0305,Vemasse,Vemasse
+TL040506,Lontas,Lontas,lontas-tl040506,-9.123,125.246,TL0405,Lolotoe,Lolotoe
+TL090106,Lore I,Lore I,lore-i-tl090106,-8.619,127.009,TL0901,Lospalos,Lospalos
+TL090107,Lore II,Lore II,lore-ii-tl090107,-8.574,127.016,TL0901,Lospalos,Lospalos
+TL040608,Lour,Lour,lour-tl040608,-9.075,125.357,TL0406,Bobonaro,Bobonaro
+TL050703,Lour,Lour,lour-tl050703,-9.106,125.457,TL0507,Zumalai,Zumalai
+TL040607,Lourba,Lourba,lourba-tl040607,-9.017,125.353,TL0406,Bobonaro,Bobonaro
+TL130410,Luca,Luca,luca-tl130410,-8.938,126.188,TL1304,Viqueque,Viqueque
+TL080204,Luculai,Luculai,luculai-tl080204,-8.642,125.356,TL0802,Liquiçá,Liquiçá
+TL040502,Lupal,Lupal,lupal-tl040502,-9.172,125.324,TL0405,Lolotoe,Lolotoe
+TL090405,Luro,Luro,luro-tl090405,-8.56,126.843,TL0904,Luro,Luro
+TL110103,Ma'abat,Ma'abat,maabat-tl110103,-8.54,126.058,TL1101,Manatuto,Manatuto
+TL060404,Macadade,Macadade,macadade-tl060404,-8.273,125.542,TL0604,Atauro,Atauro
+TL130301,Macadique,Macadique,macadique-tl130301,-8.842,126.516,TL1303,Uato-Lari,Uato-Lari
+TL030305,Macalaco,Macalaco,macalaco-tl030305,-8.574,126.528,TL0303,Quelicai,Quelicai
+TL060103,Macarenhas,Macarenhas,macarenhas-tl060103,-8.569,125.577,TL0601,Vera Cruz,Vera Cruz
+TL020403,Madabeno,Madabeno,madabeno-tl020403,-8.641,125.577,TL0204,Laulara,Laulara
+TL100204,Mahaquidan,Mahaquidan,mahaquidan-tl100204,-9.082,125.829,TL1002,Alas,Alas
+TL130203,Mahareca,Mahareca,mahareca-tl130203,-8.69,126.476,TL1302,Ossu,Ossu
+TL090206,Maina I,Maina I,maina-i-tl090206,-8.412,126.912,TL0902,Lautém,Lautém
+TL090207,Maina II,Maina II,maina-ii-tl090207,-8.501,126.868,TL0902,Lautém,Lautém
+TL040612,Male-Ubu,Male-Ubu,male-ubu-tl040612,-8.995,125.371,TL0406,Bobonaro,Bobonaro
+TL120402,Malelat,Malelat,malelat-tl120402,-9.456,124.298,TL1204,Passabe,Passabe
+TL040610,Malilait,Malilait,malilait-tl040610,-9.021,125.327,TL0406,Bobonaro,Bobonaro
+TL030313,Maluro,Maluro,maluro-tl030313,-8.675,126.528,TL0303,Quelicai,Quelicai
+TL130409,Maluro,Maluro,maluro-tl130409,-8.925,126.398,TL1304,Viqueque,Viqueque
+TL040208,Manapa,Manapa,manapa-tl040208,-8.942,125.231,TL0402,Cailaco,Cailaco
+TL110505,Manehat,Manehat,manehat-tl110505,-8.906,125.974,TL1105,Barique/Natarbora,Barique/Natarbora
+TL110603,Manelima,Manelima,manelima-tl110603,-8.795,125.921,TL1106,Laclubar,Laclubar
+TL010302,Manelobas,Manelobas,manelobas-tl010302,-8.831,125.674,TL0103,Maubisse,Maubisse
+TL010303,Manetu,Manetu,manetu-tl010303,-8.87,125.674,TL0103,Maubisse,Maubisse
+TL110404,Manlala,Manlala,manlala-tl110404,-8.843,125.954,TL1104,Soibada,Soibada
+TL020207,Manucasa,Manucasa,manucasa-tl020207,-8.721,125.631,TL0202,Liquidoe,Liquidoe
+TL110405,Manufahi,Manufahi,manufahi-tl110405,-8.818,125.886,TL1104,Soibada,Soibada
+TL100406,Manumera,Manumera,manumera-tl100406,-8.824,125.712,TL1004,Turiscai,Turiscai
+TL070507,Manusae,Manusae,manusae-tl070507,-8.786,125.35,TL0705,Hatolia,Hatolia
+TL010104,Manutasi,Manutasi,manutasi-tl010104,-8.958,125.511,TL0101,Ainaro,Ainaro
+TL050705,Mape,Mape,mape-tl050705,-9.079,125.425,TL0507,Zumalai,Zumalai
+TL060402,Maquili,Maquili,maquili-tl060402,-8.276,125.588,TL0604,Atauro,Atauro
+TL130303,Matahoi,Matahoi,matahoi-tl130303,-8.807,126.508,TL1303,Uato-Lari,Uato-Lari
+TL050403,Matai,Matai,matai-tl050403,-9.292,125.271,TL0504,Maukatar,Maukatar
+TL070102,Matata,Matata,matata-tl070102,-8.701,125.388,TL0701,Railaco,Railaco
+TL100407,Matorec,Matorec,matorec-tl100407,-8.83,125.775,TL1004,Turiscai,Turiscai
+TL010203,Mau-Chiga,Mau-Chiga,mau-chiga-tl010203,-8.968,125.564,TL0102,Hatu-Builico,Hatu-Builico
+TL010107,Mau-Nuno,Mau-Nuno,mau-nuno-tl010107,-9.039,125.475,TL0101,Ainaro,Ainaro
+TL070510,Mau-Ubu,Mau-Ubu,mau-ubu-tl070510,-8.726,125.346,TL0705,Hatolia,Hatolia
+TL010106,Mau-Ulo,Mau-Ulo,mau-ulo-tl010106,-8.99,125.461,TL0101,Ainaro,Ainaro
+TL080305,Maubaralissa,Maubaralissa,maubaralissa-tl080305,-8.655,125.207,TL0803,Maubara,Maubara
+TL010301,Maubisse,Maubisse,maubisse-tl010301,-8.846,125.575,TL0103,Maubisse,Maubisse
+TL050603,Maudemo,Maudemo,maudemo-tl050603,-9.369,125.165,TL0506,Tilomar,Tilomar
+TL010306,Maulau,Maulau,maulau-tl010306,-8.804,125.667,TL0103,Maubisse,Maubisse
+TL020306,Maumeta,Maumeta,maumeta-tl020306,-8.672,125.658,TL0203,Remexio,Remexio
+TL080108,Maumeta,Maumeta,maumeta-tl080108,-8.603,125.347,TL0801,Bazartete,Bazartete
+TL090501,Mehara,Mehara,mehara-tl090501,-8.446,127.158,TL0905,Tutuala,Tutuala
+TL040203,Meligo,Meligo,meligo-tl040203,-8.904,125.235,TL0402,Cailaco,Cailaco
+TL080105,Metagou,Metagou,metagou-tl080105,-8.637,125.369,TL0801,Bazartete,Bazartete
+TL060606,Meti Aut,Meti Aut,meti-aut-tl060606,-8.539,125.621,TL0606,Cristo Rei,Cristo Rei
+TL100408,Mindelo,Mindelo,mindelo-tl100408,-8.894,125.708,TL1004,Turiscai,Turiscai
+TL070204,Mirtutu,Mirtutu,mirtutu-tl070204,-8.759,125.412,TL0702,Ermera,Ermera
+TL040611,Molop,Molop,molop-tl040611,-9.109,125.335,TL0406,Bobonaro,Bobonaro
+TL060106,Motael,Motael,motael-tl060106,-8.551,125.568,TL0601,Vera Cruz,Vera Cruz
+TL080104,Motaulun,Motaulun,motaulun-tl080104,-8.586,125.413,TL0801,Bazartete,Bazartete
+TL090108,Muapitine,Muapitine,muapitine-tl090108,-8.527,127.098,TL0901,Lospalos,Lospalos
+TL010201,Mulo,Mulo,mulo-tl010201,-8.91,125.566,TL0102,Hatu-Builico,Hatu-Builico
+TL120108,Naimeco,Naimeco,naimeco-tl120108,-9.308,124.402,TL1201,Pante Macassar,Pante Macassar
+TL030314,Namanei,Namanei,namanei-tl030314,-8.552,126.627,TL0303,Quelicai,Quelicai
+TL020201,Namoleso,Namoleso,namoleso-tl020201,-8.724,125.651,TL0202,Liquidoe,Liquidoe
+TL050203,Nanu,Nanu,nanu-tl050203,-9.283,125.038,TL0502,Fatumean,Fatumean
+TL120101,Nipani,Nipani,nipani-tl120101,-9.228,124.448,TL1201,Pante Macassar,Pante Macassar
+TL030206,Nunira,Nunira,nunira-tl030206,-8.462,126.648,TL0302,Laga,Laga
+TL010202,Nuno-Mogue,Nuno-Mogue,nuno-mogue-tl010202,-8.919,125.509,TL0102,Hatu-Builico,Hatu-Builico
+TL070404,Obulo,Obulo,obulo-tl070404,-8.98,125.358,TL0704,Atsabe,Atsabe
+TL040104,Odomau,Odomau,odomau-tl040104,-8.964,125.184,TL0401,Maliana,Maliana
+TL040613,Oe-leu,Oe-leu,oe-leu-tl040613,-9.035,125.287,TL0406,Bobonaro,Bobonaro
+TL050402,Ogues,Ogues,ogues-tl050402,-9.268,125.216,TL0504,Maukatar,Maukatar
+TL040501,Opa,Opa,opa-tl040501,-9.187,125.276,TL0405,Lolotoe,Lolotoe
+TL100409,Orana,Orana,orana-tl100409,-8.879,125.757,TL1004,Turiscai,Turiscai
+TL110601,Orlalan,Orlalan,orlalan-tl110601,-8.781,125.988,TL1106,Laclubar,Laclubar
+TL030503,Ossoala,Ossoala,ossoala-tl030503,-8.636,126.291,TL0305,Vemasse,Vemasse
+TL130206,Ossorua,Ossorua,ossorua-tl130206,-8.756,126.449,TL1302,Ossu,Ossu
+TL030405,Ossu-Huna,Ossu-Huna,ossu-huna-tl030405,-8.645,126.609,TL0304,Baguia,Baguia
+TL130204,Ossu de Cima,Ossu de Cima,ossu-de-cima-tl130204,-8.754,126.364,TL1302,Ossu,Ossu
+TL030502,Ostico,Ostico,ostico-tl030502,-8.528,126.312,TL0305,Vemasse,Vemasse
+TL090208,Pairara,Pairara,pairara-tl090208,-8.397,126.937,TL0902,Lautém,Lautém
+TL070401,Paramin,Paramin,paramin-tl070401,-8.931,125.413,TL0704,Atsabe,Atsabe
+TL090209,Parlamento,Parlamento,parlamento-tl090209,-8.367,126.968,TL0902,Lautém,Lautém
+TL070201,Poetete,Poetete,poetete-tl070201,-8.746,125.393,TL0702,Ermera,Ermera
+TL070202,Ponilala,Ponilala,ponilala-tl070202,-8.722,125.381,TL0702,Ermera,Ermera
+TL040205,Ppurugoa,Ppurugoa,ppurugoa-tl040205,-8.815,125.242,TL0402,Cailaco,Cailaco
+TL090109,Raça,Raça,raa-tl090109,-8.436,126.964,TL0901,Lospalos,Lospalos
+TL050701,Raimea,Raimea,raimea-tl050701,-9.19,125.485,TL0507,Zumalai,Zumalai
+TL070209,Raimerhei,Raimerhei,raimerhei-tl070209,-8.815,125.399,TL0702,Ermera,Ermera
+TL040403,Rairobo,Rairobo,rairobo-tl040403,-8.783,125.147,TL0404,Atabae,Atabae
+TL070207,Riheu,Riheu,riheu-tl070207,-8.732,125.436,TL0702,Ermera,Ermera
+TL040103,Ritabou,Ritabou,ritabou-tl040103,-8.964,125.208,TL0401,Maliana,Maliana
+TL100107,Rotuto,Rotuto,rotuto-tl100107,-9.011,125.596,TL1001,Same,Same
+TL040102,Rraifun,Rraifun,rraifun-tl040102,-8.995,125.273,TL0401,Maliana,Maliana
+TL040201,Rraiheu,Rraiheu,rraiheu-tl040201,-8.965,125.299,TL0402,Cailaco,Cailaco
+TL070105,Rrailaco Craic,Rrailaco Craic,rrailaco-craic-tl070105,-8.69,125.473,TL0701,Railaco,Railaco
+TL070106,Rrailaco Leten,Rrailaco Leten,rrailaco-leten-tl070106,-8.685,125.5,TL0701,Railaco,Railaco
+TL020110,Saboria,Saboria,saboria-tl020110,-8.674,125.605,TL0201,Aileu Vila,Aileu Vila
+TL060301,Sabuli,Sabuli,sabuli-tl060301,-8.554,125.706,TL0603,Metinaro,Metinaro
+TL040107,Saburai,Saburai,saburai-tl040107,-9.058,125.234,TL0401,Maliana,Maliana
+TL030208,Saelari,Saelari,saelari-tl030208,-8.485,126.703,TL0302,Laga,Laga
+TL030205,Sagadati,Sagadati,sagadati-tl030205,-8.521,126.698,TL0302,Laga,Laga
+TL030106,Samalari,Samalari,samalari-tl030106,-8.539,126.494,TL0301,Baucau,Baucau
+TL030204,Samalari,Samalari,samalari-tl030204,-8.466,126.688,TL0302,Laga,Laga
+TL030407,Samalari,Samalari,samalari-tl030407,-8.591,126.65,TL0304,Baguia,Baguia
+TL070107,Samalete,Samalete,samalete-tl070107,-8.67,125.521,TL0701,Railaco,Railaco
+TL070506,Samara,Samara,samara-tl070506,-8.841,125.306,TL0705,Hatolia,Hatolia
+TL110401,Samoro,Samoro,samoro-tl110401,-8.884,125.926,TL1104,Soibada,Soibada
+TL110606,Sanana'in,Sanana'in,sananain-tl110606,-8.653,125.96,TL1106,Laclubar,Laclubar
+TL040305,Sanirin,Sanirin,sanirin-tl040305,-8.903,125.022,TL0403,Balibo,Balibo
+TL060201,Santa Cruz,Santa Cruz,santa-cruz-tl060201,-8.562,125.582,TL0602,Nain Feto,Nain Feto
+TL110104,Sau,Sau,sau-tl110104,-8.507,125.994,TL1101,Manatuto,Manatuto
+TL030110,Seical,Seical,seical-tl030110,-8.507,126.521,TL0301,Baucau,Baucau
+TL020109,Seloi Craic,Seloi Craic,seloi-craic-tl020109,-8.697,125.534,TL0201,Aileu Vila,Aileu Vila
+TL020108,Seloi Malere,Seloi Malere,seloi-malere-tl020108,-8.711,125.554,TL0201,Aileu Vila,Aileu Vila
+TL090210,Serelau,Serelau,serelau-tl090210,-8.446,126.845,TL0902,Lautém,Lautém
+TL040615,Sibuni,Sibuni,sibuni-tl040615,-9.083,125.328,TL0406,Bobonaro,Bobonaro
+TL030203,Soba,Soba,soba-tl030203,-8.476,126.613,TL0302,Laga,Laga
+TL040614,Soilesu,Soilesu,soilesu-tl040614,-8.983,125.338,TL0406,Bobonaro,Bobonaro
+TL010103,Soro,Soro,soro-tl010103,-9.027,125.524,TL0101,Ainaro,Ainaro
+TL090110,Souro,Souro,souro-tl090110,-8.56,126.949,TL0901,Lospalos,Lospalos
+TL050503,Suai Loro,Suai Loro,suai-loro-tl050503,-9.35,125.254,TL0505,Suai,Suai
+TL020303,Suco-Liurai,Suco-Liurai,suco-liurai-tl020303,-8.583,125.729,TL0203,Remexio,Remexio
+TL010308,Suco Liurai,Suco Liurai,suco-liurai-tl010308,-8.854,125.528,TL0103,Maubisse,Maubisse
+TL020111,Suco Liurai,Suco Liurai,suco-liurai-tl020111,-8.786,125.507,TL0201,Aileu Vila,Aileu Vila
+TL120203,Suni-Ufe,Suni-Ufe,suni-ufe-tl120203,-9.285,124.203,TL1202,Nitibe,Nitibe
+TL010102,Suro-Craik,Suro-Craik,suro-craik-tl010102,-9.074,125.553,TL0101,Ainaro,Ainaro
+TL120105,Taiboco,Taiboco,taiboco-tl120105,-9.281,124.282,TL1201,Pante Macassar,Pante Macassar
+TL100203,Taitudac,Taitudac,taitudac-tl100203,-9.043,125.737,TL1002,Alas,Alas
+TL070203,Talimoro,Talimoro,talimoro-tl070203,-8.739,125.417,TL0702,Ermera,Ermera
+TL020402,Talitu,Talitu,talitu-tl020402,-8.608,125.622,TL0204,Laulara,Laulara
+TL040616,Tapo,Tapo,tapo-tl040616,-9.063,125.277,TL0406,Bobonaro,Bobonaro
+TL040106,Tapo/Memo,Tapo/Memo,tapomemo-tl040106,-8.993,125.165,TL0401,Maliana,Maliana
+TL070109,Taraço,Taraço,tarao-tl070109,-8.651,125.484,TL0701,Railaco,Railaco
+TL050102,Taroman,Taroman,taroman-tl050102,-9.206,125.172,TL0501,Fatululic,Fatululic
+TL050708,Tashilin,Tashilin,tashilin-tl050708,-9.187,125.419,TL0507,Zumalai,Zumalai
+TL040617,Tebabui,Tebabui,tebabui-tl040617,-9.01,125.373,TL0406,Bobonaro,Bobonaro
+TL030202,Tequino Mata,Tequino Mata,tequino-mata-tl030202,-8.504,126.598,TL0302,Laga,Laga
+TL070407,Tiarlelo,Tiarlelo,tiarlelo-tl070407,-8.922,125.367,TL0704,Atsabe,Atsabe
+TL080103,Tibar,Tibar,tibar-tl080103,-8.601,125.493,TL0801,Bazartete,Bazartete
+TL090306,Tirilolo,Tirilolo,tirilolo-tl090306,-8.72,126.768,TL0903,Iliomar,Iliomar
+TL070103,Tocoluli,Tocoluli,tocoluli-tl070103,-8.697,125.419,TL0701,Railaco,Railaco
+TL020404,Tohumeta,Tohumeta,tohumeta-tl020404,-8.634,125.545,TL0204,Laulara,Laulara
+TL030108,Triloca,Triloca,triloca-tl030108,-8.492,126.376,TL0301,Baucau,Baucau
+TL030109,Trilolo,Trilolo,trilolo-tl030109,-8.472,126.398,TL0301,Baucau,Baucau
+TL020302,Tulataqueo,Tulataqueo,tulataqueo-tl020302,-8.619,125.734,TL0203,Remexio,Remexio
+TL090502,Tutuala,Tutuala,tutuala-tl090502,-8.442,127.241,TL0905,Tutuala,Tutuala
+TL100108,Tutuluro,Tutuluro,tutuluro-tl100108,-8.973,125.706,TL1001,Same,Same
+TL130208,Uabubo,Uabubo,uabubo-tl130208,-8.742,126.455,TL1302,Ossu,Ossu
+TL030410,Uacala,Uacala,uacala-tl030410,-8.604,126.761,TL0304,Baguia,Baguia
+TL130406,Uai Mori,Uai Mori,uai-mori-tl130406,-8.85,126.327,TL1304,Viqueque,Viqueque
+TL130201,Uaibobo,Uaibobo,uaibobo-tl130201,-8.636,126.474,TL1302,Ossu,Ossu
+TL030505,Uaigae,Uaigae,uaigae-tl030505,-8.581,126.227,TL0305,Vemasse,Vemasse
+TL130205,Uaigia,Uaigia,uaigia-tl130205,-8.766,126.425,TL1302,Ossu,Ossu
+TL030603,Uailaha,Uailaha,uailaha-tl030603,-8.65,126.398,TL0306,Venilale,Venilale
+TL030604,Uaiolo,Uaiolo,uaiolo-tl030604,-8.674,126.421,TL0306,Venilale,Venilale
+TL130302,Uaitame,Uaitame,uaitame-tl130302,-8.808,126.56,TL1303,Uato-Lari,Uato-Lari
+TL130103,Uani Uma,Uani Uma,uani-uma-tl130103,-8.736,126.67,TL1301,Uatucarbau,Uatucarbau
+TL030608,Uataco,Uataco,uataco-tl030608,-8.69,126.435,TL0306,Venilale,Venilale
+TL030506,Uatu-Lari,Uatu-Lari,uatu-lari-tl030506,-8.571,126.314,TL0305,Vemasse,Vemasse
+TL050707,Ucecai,Ucecai,ucecai-tl050707,-9.034,125.436,TL0507,Zumalai,Zumalai
+TL080109,Ulmera,Ulmera,ulmera-tl080109,-8.61,125.444,TL0801,Bazartete,Bazartete
+TL030605,Uma Ana Ico,Uma Ana Ico,uma-ana-ico-tl030605,-8.591,126.373,TL0306,Venilale,Venilale
+TL030606,Uma Ana Ulu,Uma Ana Ulu,uma-ana-ulu-tl030606,-8.589,126.406,TL0306,Venilale,Venilale
+TL100205,Uma Berloic,Uma Berloic,uma-berloic-tl100205,-9.106,125.896,TL1002,Alas,Alas
+TL110502,Uma Boco,Uma Boco,uma-boco-tl110502,-9.003,126.044,TL1105,Barique/Natarbora,Barique/Natarbora
+TL110303,Uma Naruc,Uma Naruc,uma-naruc-tl110303,-8.637,125.902,TL1103,Laclo,Laclo
+TL130403,Uma Quic,Uma Quic,uma-quic-tl130403,-8.914,126.357,TL1304,Viqueque,Viqueque
+TL130502,Uma Tolu,Uma Tolu,uma-tolu-tl130502,-8.88,126.223,TL1305,Lacluta,Lacluta
+TL130401,Uma Uain Craic,Uma Uain Craic,uma-uain-craic-tl130401,-8.879,126.388,TL1304,Viqueque,Viqueque
+TL130408,Uma Uain Leten,Uma Uain Leten,uma-uain-leten-tl130408,-8.9,126.491,TL1304,Viqueque,Viqueque
+TL110302,Umacaduac,Umacaduac,umacaduac-tl110302,-8.522,125.892,TL1103,Laclo,Laclo
+TL070509,Urahou,Urahou,urahou-tl070509,-8.711,125.315,TL0705,Hatolia,Hatolia
+TL120303,Usi-Tacae,Usi-Tacae,usi-tacae-tl120303,-9.358,124.329,TL1203,Oesilo,Oesilo
+TL120201,Usi-Taco,Usi-Taco,usi-taco-tl120201,-9.331,124.188,TL1202,Nitibe,Nitibe
+TL120302,Usi-Taqueno,Usi-Taqueno,usi-taqueno-tl120302,-9.408,124.34,TL1203,Oesilo,Oesilo
+TL080304,Vatuboro,Vatuboro,vatuboro-tl080304,-8.691,125.123,TL0803,Maubara,Maubara
+TL080303,Vatuvou,Vatuvou,vatuvou-tl080303,-8.64,125.262,TL0803,Maubara,Maubara
+TL080306,Vaviquinia,Vaviquinia,vaviquinia-tl080306,-8.632,125.191,TL0803,Maubara,Maubara
+TL030501,Vemase,Vemase,vemase-tl030501,-8.583,126.267,TL0305,Vemasse,Vemasse
+TL130304,Vessoru,Vessoru,vessoru-tl130304,-8.736,126.627,TL1303,Uato-Lari,Uato-Lari
+TL060102,Vila Verde,Vila Verde,vila-verde-tl060102,-8.573,125.57,TL0601,Vera Cruz,Vera Cruz
+TL030105,Wailili,Wailili,wailili-tl030105,-8.557,126.463,TL0301,Baucau,Baucau
+TL090406,Wairoce,Wairoce,wairoce-tl090406,-8.503,126.8,TL0904,Luro,Luro
+TL030304,Waitame,Waitame,waitame-tl030304,-8.593,126.586,TL0303,Quelicai,Quelicai
+TL130405,Watu Dere,Watu Dere,watu-dere-tl130405,-8.921,126.438,TL1304,Viqueque,Viqueque
+TL050702,Zulo,Zulo,zulo-tl050702,-9.142,125.437,TL0507,Zumalai,Zumalai

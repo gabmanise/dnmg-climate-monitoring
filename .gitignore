@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+Data/QC/~$*
+
+.DS_Store
+**/.DS_Store
+**/~$*.xlsx
+*.pyc
+__pycache__/
